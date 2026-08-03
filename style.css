@@ -4,37 +4,37 @@
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
 
-  /* Theme Palette - Warm Slate & Orange Accent Theme */
-  --color-primary: #ff6b35;
-  --color-primary-rgb: 255, 107, 53;
-  --color-primary-dark: #e0531f;
-  --color-secondary: #00b4d8;
-  --color-secondary-rgb: 0, 180, 216;
-  --color-secondary-dark: #0077b6;
+  /* Theme Palette - Prestigious Royal Blue & Gold Theme */
+  --color-primary: #181166;
+  --color-primary-rgb: 24, 17, 102;
+  --color-primary-dark: #0f0a4a;
+  --color-secondary: #D4AF37;
+  --color-secondary-rgb: 212, 175, 55;
+  --color-secondary-dark: #b8962b;
   
-  --color-bg-dark: #f5f0e6;        /* Warm sand/cream background for alternating sections */
-  --color-bg-slate: #fdfbf7;       /* Soft eggshell background for base sections (avoids blank white) */
+  --color-bg-dark: #f4f6fa;        /* Cool white-gray background for alternating sections */
+  --color-bg-slate: #ffffff;       /* Pure white base background */
   --color-bg-card: #ffffff;        /* Cards remain clean white for contrast */
   --color-bg-card-hover: #ffffff;
   
-  --color-text: #1e293b;           /* Slate-800 for body text */
-  --color-text-rgb: 30, 41, 59;
-  --color-text-light: #57657a;     /* Slate-600 for secondary text */
+  --color-text: #181166;           /* Deep Royal Blue for primary body text */
+  --color-text-rgb: 24, 17, 102;
+  --color-text-light: #51557d;     /* Cool blue-gray for description text */
   --color-white: #ffffff;
   
-  --color-accent: #ffbe0b;
+  --color-accent: #D4AF37;
   --color-success: #2ec4b6;
-  --color-info: #0077b6;
+  --color-info: #00b4d8;
   --color-warning: #f77f00;
   --color-danger: #d62828;
   
   /* Shadows & Highlights */
-  --shadow-sm: 0 4px 10px rgba(139, 92, 26, 0.03);
-  --shadow: 0 10px 30px rgba(139, 92, 26, 0.06);
-  --shadow-lg: 0 20px 45px rgba(139, 92, 26, 0.08);
-  --shadow-glow-primary: 0 8px 25px rgba(255, 107, 53, 0.25);
+  --shadow-sm: 0 4px 10px rgba(24, 17, 102, 0.03);
+  --shadow: 0 10px 30px rgba(24, 17, 102, 0.06);
+  --shadow-lg: 0 20px 45px rgba(24, 17, 102, 0.08);
+  --shadow-glow-primary: 0 8px 25px rgba(212, 175, 55, 0.25);
   
-  --glass-border: rgba(255, 107, 53, 0.12);
+  --glass-border: rgba(212, 175, 55, 0.22);
   --glass-bg: rgba(255, 255, 255, 0.9);
   
   --border-radius: 12px;
@@ -133,7 +133,7 @@ img {
   text-align: center;
   margin-bottom: 4rem;
   font-family: var(--font-heading);
-  background: linear-gradient(135deg, #1e293b 30%, var(--color-primary) 100%);
+  background: linear-gradient(135deg, var(--color-primary) 30%, var(--color-secondary) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   position: relative;
@@ -151,7 +151,7 @@ img {
   width: 60px;
   height: 4px;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
 }
 
 /* ==========================================================================
@@ -349,7 +349,7 @@ nav .container {
   justify-content: center;
   position: relative;
   overflow: hidden;
-  /* Dark-to-orange gradient for hero section (not too dark, not too bright, rich in orange) */
+  /* Dark-to-blue gradient for hero section (not too dark, not too bright, rich in royal blue) */
   background: linear-gradient(135deg, #1d2636 0%, var(--color-primary-dark) 50%, var(--color-primary) 100%);
   background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
   background-size: 32px 32px;
@@ -383,7 +383,7 @@ nav .container {
   font-weight: 900;
   font-family: var(--font-heading);
   letter-spacing: -0.03em;
-  background: linear-gradient(135deg, #1e293b 30%, var(--color-primary) 100%);
+  background: linear-gradient(135deg, #181166 20%, var(--color-secondary) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   line-height: 1.1;
@@ -394,7 +394,7 @@ nav .container {
 .hero-subtitle {
   font-size: 1.85rem;
   font-weight: 800;
-  color: var(--color-primary); /* Changed to orange */
+  color: var(--color-secondary); /* Gold accent */
   margin-bottom: 1.5rem;
   font-family: var(--font-heading);
   letter-spacing: 0.5px;
@@ -403,7 +403,7 @@ nav .container {
 
 .hero-tagline {
   font-size: 1.15rem;
-  color: var(--color-primary); /* Changed to orange */
+  color: var(--color-secondary); /* Gold tagline */
   max-width: 620px;
   margin: 0 auto 3rem;
   line-height: 1.8;
@@ -433,7 +433,7 @@ nav .container {
   border-radius: var(--border-radius);
   font-weight: 700;
   font-size: 1.05rem;
-  box-shadow: var(--shadow-glow-primary);
+  box-shadow: 0 8px 20px rgba(var(--color-primary-rgb), 0.18);
   border: none;
   cursor: pointer;
   transition: var(--transition);
@@ -452,35 +452,35 @@ nav .container {
 
 .button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 25px rgba(255, 107, 53, 0.35);
+  box-shadow: 0 12px 25px rgba(var(--color-primary-rgb), 0.3);
 }
 
 .button:hover::before {
   transform: translateX(100%);
 }
 
-/* Hero primary button - White background with orange accent for high contrast on gradient */
+/* Hero primary button - White background with blue accent for high contrast on gradient */
 .hero .button {
   background: var(--color-white);
   color: var(--color-primary-dark);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-  border: 1.5px solid var(--color-primary); /* Thin orange border added */
+  border: 1.5px solid var(--color-primary); /* Thin blue border */
 }
 
 .hero .button:hover {
-  background: var(--color-primary); /* Keeps original fill hover */
+  background: var(--color-primary); /* Blue fill on hover */
   color: var(--color-white);
   border-color: var(--color-primary);
-  box-shadow: var(--shadow-glow-primary);
+  box-shadow: 0 8px 25px rgba(var(--color-primary-rgb), 0.35);
 }
 
 .button.button-secondary {
   background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-secondary-dark) 100%);
-  box-shadow: 0 8px 20px rgba(0, 180, 216, 0.15);
+  box-shadow: 0 8px 20px rgba(var(--color-secondary-rgb), 0.15);
 }
 
 .button.button-secondary:hover {
-  box-shadow: 0 12px 25px rgba(0, 180, 216, 0.25);
+  box-shadow: 0 12px 25px rgba(var(--color-secondary-rgb), 0.25);
 }
 
 /* ==========================================================================
@@ -503,7 +503,7 @@ nav .container {
 .vision-content,
 .mission-content {
   background: var(--color-bg-card);
-  border: 1.5px solid var(--color-primary); /* Thin orange border by default */
+  border: 1.5px solid var(--color-secondary); /* Thin gold border by default */
   border-radius: var(--border-radius-lg);
   padding: 3rem;
   box-shadow: var(--shadow);
@@ -557,7 +557,7 @@ nav .container {
 .mission-content ul li::before {
   content: '✓';
   font-weight: 900;
-  color: var(--color-primary); /* Swapped checkmark to primary orange to maximize orange accents */
+  color: var(--color-secondary); /* Gold checkmarks */
   position: absolute;
   left: 0;
   top: 2px;
@@ -592,7 +592,7 @@ nav .container {
 
 .objective-card {
   background: var(--color-bg-card);
-  border: 1.5px solid var(--color-primary); /* Thin orange border by default */
+  border: 1.5px solid var(--color-secondary); /* Thin gold border by default */
   border-radius: var(--border-radius);
   padding: 2.5rem 2rem;
   text-align: center;
@@ -607,7 +607,7 @@ nav .container {
 .objective-card:hover {
   transform: translateY(-8px);
   border-color: var(--color-primary);
-  box-shadow: 0 15px 35px rgba(255, 107, 53, 0.1);
+  box-shadow: 0 15px 35px rgba(var(--color-primary-rgb), 0.15);
 }
 
 .objective-card i {
@@ -647,7 +647,7 @@ nav .container {
 
 .preview-item {
   background: var(--color-bg-card);
-  border: 1.5px solid var(--color-primary); /* Thin orange border by default */
+  border: 1.5px solid var(--color-secondary); /* Thin gold border by default */
   border-radius: var(--border-radius-lg);
   padding: 2.5rem;
   box-shadow: var(--shadow-sm);
@@ -694,14 +694,14 @@ nav .container {
   font-weight: 700;
   font-size: 0.95rem;
   transition: var(--transition);
-  box-shadow: var(--shadow-glow-primary);
+  box-shadow: 0 8px 20px rgba(var(--color-primary-rgb), 0.18);
   width: 100%;
   max-width: 260px;
 }
 
 .download-button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 20px rgba(255, 107, 53, 0.35);
+  box-shadow: 0 10px 20px rgba(var(--color-primary-rgb), 0.3);
 }
 
 .download-button i {
@@ -784,12 +784,12 @@ nav .container {
   content: '';
   position: absolute;
   width: 3px;
-  background: linear-gradient(to bottom, var(--color-primary), var(--color-primary-dark));
+  background: linear-gradient(to bottom, var(--color-secondary), var(--color-secondary-dark));
   top: 0;
   bottom: 0;
   left: 32px; /* Center-left track layout */
   opacity: 0.8;
-  box-shadow: 0 0 10px rgba(255, 107, 53, 0.2);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
 }
 
 .timeline-item {
@@ -810,11 +810,11 @@ nav .container {
   height: 36px;
   border-radius: 50%;
   background: var(--color-bg-slate);
-  border: 3px solid var(--color-primary);
+  border: 3px solid var(--color-secondary);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-primary);
+  color: var(--color-secondary);
   box-shadow: var(--shadow-sm);
   z-index: 10;
   font-size: 0.9rem;
@@ -822,8 +822,8 @@ nav .container {
 }
 
 .timeline-item:hover .timeline-dot {
-  background: var(--color-primary);
-  border-color: var(--color-primary);
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
   color: var(--color-white);
   box-shadow: var(--shadow-glow-primary);
   transform: scale(1.15);
@@ -831,7 +831,7 @@ nav .container {
 
 .timeline-content {
   background: var(--color-bg-card);
-  border: 1.5px solid var(--color-primary); /* Thin orange border by default */
+  border: 1.5px solid var(--color-secondary); /* Thin gold border by default */
   border-radius: var(--border-radius);
   padding: 2.25rem 2.5rem;
   box-shadow: var(--shadow-sm);
@@ -886,7 +886,7 @@ nav .container {
 
 .contact-card {
   background: var(--color-bg-card);
-  border: 1.5px solid var(--color-primary); /* Thin orange border by default */
+  border: 1.5px solid var(--color-secondary); /* Thin gold border by default */
   border-radius: var(--border-radius-lg);
   padding: 3rem 2rem;
   text-align: center;
@@ -1004,7 +1004,7 @@ nav .container {
   bottom: 0;
   width: 30px;
   height: 2px;
-  background-color: var(--color-primary);
+  background-color: var(--color-secondary); /* Gold underline for visibility on dark footer */
 }
 
 .footer-info span {
@@ -1023,7 +1023,7 @@ nav .container {
 }
 
 .footer-links a:hover {
-  color: var(--color-primary);
+  color: var(--color-secondary); /* Gold text on hover */
   transform: translateX(5px);
 }
 
@@ -1161,7 +1161,7 @@ nav .container {
 
 .modal-container {
   background: var(--color-bg-slate);
-  border: 1.5px solid var(--color-primary); /* Solid orange border */
+  border: 1.5px solid var(--color-secondary); /* Solid gold border */
   width: 100%;
   max-width: 780px;
   border-radius: var(--border-radius-lg);
@@ -1208,13 +1208,13 @@ nav .container {
 .modal-header {
   padding: 2.25rem 2.5rem 1.5rem; /* Reduced padding from 3.5rem for compactness */
   text-align: center;
-  background: linear-gradient(135deg, rgba(255, 107, 53, 0.05) 0%, rgba(0, 180, 216, 0.05) 100%);
+  background: linear-gradient(135deg, rgba(var(--color-secondary-rgb), 0.06) 0%, rgba(var(--color-primary-rgb), 0.06) 100%);
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .modal-header-icon {
   font-size: 3rem;
-  color: var(--color-primary);
+  color: var(--color-secondary); /* Gold icon */
   margin-bottom: 1.25rem;
   display: inline-block;
   animation: pulseIcon 2.5s infinite ease-in-out;
@@ -1259,7 +1259,7 @@ nav .container {
 
 .modal-option-card {
   background: var(--color-bg-slate);
-  border: 1.5px solid var(--color-primary); /* Thin orange border by default */
+  border: 1.5px solid var(--color-secondary); /* Thin gold border by default */
   border-radius: var(--border-radius-lg);
   padding: 1.75rem 1.5rem; /* Reduced padding from 2.5rem/2rem */
   text-align: center;
@@ -1272,7 +1272,7 @@ nav .container {
 }
 
 .modal-option-card.active {
-  border-color: var(--color-primary);
+  border-color: var(--color-secondary);
 }
 
 
@@ -1321,8 +1321,8 @@ nav .container {
 }
 
 .modal-option-card.active .option-icon {
-  background-color: rgba(255, 107, 53, 0.08);
-  color: var(--color-primary);
+  background-color: rgba(var(--color-secondary-rgb), 0.08);
+  color: var(--color-secondary);
 }
 
 .modal-option-card.disabled .option-icon {
@@ -1349,7 +1349,7 @@ nav .container {
 }
 
 .modal-option-card.active .option-date {
-  color: var(--color-primary);
+  color: var(--color-secondary);
 }
 
 .modal-option-card.disabled .option-date {
@@ -1378,12 +1378,12 @@ nav .container {
 .modal-option-card.active .option-button {
   background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
   color: var(--color-white);
-  box-shadow: var(--shadow-glow-primary);
+  box-shadow: 0 4px 12px rgba(var(--color-primary-rgb), 0.15);
 }
 
 .modal-option-card.active .option-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(255, 107, 53, 0.35);
+  box-shadow: 0 8px 20px rgba(var(--color-primary-rgb), 0.3);
 }
 
 .modal-option-card.disabled .option-button {
