@@ -205,10 +205,10 @@
                         <i class="fas fa-file-alt"></i>
                     </div>
                     <div class="timeline-content">
-                        <div class="timeline-time">Pendaftaran dan Unggah Berkas</div>
-                        <h3 class="timeline-title">19 Juni - 5 Agustus 2026</h3>
-                        <p class="timeline-description">Periode pendaftaran peserta dan pengumpulan berkas administrasi.
-                        </p>
+                        <div class="timeline-time">Pendaftaran</div>
+                        <h3 class="timeline-title">Gelombang I: 19 Juni - 5 Agustus 2026</h3>
+                        <h3 class="timeline-title">Gelombang II: 12 - 27 Agustus 2026</h3>
+                        <p class="timeline-description">Periode pendaftaran peserta dan pengunggahan berkas online.</p>
                     </div>
                 </div>
 
@@ -218,7 +218,8 @@
                     </div>
                     <div class="timeline-content">
                         <div class="timeline-time">Seleksi Administrasi</div>
-                        <h3 class="timeline-title">6 - 9 Agustus 2026</h3>
+                        <h3 class="timeline-title">Gelombang I: 6 - 9 Agustus 2026</h3>
+                        <h3 class="timeline-title">Gelombang II: 28 - 31 Agustus 2026</h3>
                         <p class="timeline-description">Proses verifikasi dan seleksi kelengkapan berkas peserta.</p>
                     </div>
                 </div>
@@ -229,8 +230,9 @@
                     </div>
                     <div class="timeline-content">
                         <div class="timeline-time">Pengumuman Seleksi Administrasi</div>
-                        <h3 class="timeline-title">10 Agustus 2026</h3>
-                        <p class="timeline-description">Pengumuman hasil seleksi administrasi peserta.</p>
+                        <h3 class="timeline-title">Gelombang I: 10 Agustus 2026</h3>
+                        <h3 class="timeline-title">Gelombang II: 1 September 2026</h3>
+                        <p class="timeline-description">Pengumuman hasil seleksi berkas administrasi kelayakan peserta.</p>
                     </div>
                 </div>
 
@@ -241,7 +243,7 @@
                     <div class="timeline-content">
                         <div class="timeline-time">Pembayaran</div>
                         <h3 class="timeline-title">Gelombang I: 10 - 24 Agustus 2026</h3>
-                        <h3 class="timeline-title">Gelombang II: 25 Agustus - 10 September 2026</h3>
+                        <h3 class="timeline-title">Gelombang II: 1 - 10 September 2026</h3>
                         <p class="timeline-description">Periode pembayaran biaya pendaftaran kompetisi.</p>
                     </div>
                 </div>
@@ -423,7 +425,7 @@
                             <i class="fas fa-users"></i>
                         </div>
                         <h3 class="option-title">Gelombang II</h3>
-                        <p class="option-date"><i class="far fa-calendar-alt"></i> 25 Agustus - 10 September 2026</p>
+                        <p class="option-date"><i class="far fa-calendar-alt"></i> 1 - 10 September 2026</p>
                         <p class="option-desc">Pendaftaran gelombang kedua akan dibuka setelah proses seleksi
                             administrasi gelombang pertama selesai.</p>
                         <!-- Link formulir Google Form pendaftaran Gelombang II -->
@@ -541,13 +543,13 @@
         // Pendaftaran Gelombang Date Logic
         function updateRegistrationStatus() {
             // Set dateOverride to 'g1' or 'g2' or 'closed' to manually test the different UI states
-            const dateOverride = 'null';
+            const dateOverride = null;
 
             let now = new Date();
             if (dateOverride === 'g1') {
                 now = new Date(2026, 7, 15); // Simulated date during Gelombang I (Aug 15)
             } else if (dateOverride === 'g2') {
-                now = new Date(2026, 7, 30); // Simulated date during Gelombang II (Aug 30)
+                now = new Date(2026, 8, 5); // Simulated date during Gelombang II (Sept 5)
             } else if (dateOverride === 'closed') {
                 now = new Date(2026, 9, 20); // Simulated date after registration closed (Oct 20)
             }
@@ -555,7 +557,7 @@
             const startG1 = new Date(2026, 7, 10, 0, 0, 0); // 10 Agustus 2026
             const endG1 = new Date(2026, 7, 24, 23, 59, 59); // 24 Agustus 2026
 
-            const startG2 = new Date(2026, 7, 25, 0, 0, 0); // 25 Agustus 2026
+            const startG2 = new Date(2026, 8, 1, 0, 0, 0); // 1 September 2026
             const endG2 = new Date(2026, 8, 10, 23, 59, 59); // 10 September 2026
 
             const g1Card = document.querySelector('.modal-option-card:nth-child(1)');
