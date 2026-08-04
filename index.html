@@ -29,7 +29,7 @@ content="COMMATH XIV, COMMATH 2026, lomba matematika nasional, olimpiade matemat
                     <img src="images/daas.png" alt="Race Logo" class="logo-img">
                 </a>
                 <a href="index.html">
-                    <h4 class="logo-text">COMMATH XIV 2026 | Kompetisi Matematika Nasional UIN Walisongo Semarang</h4>
+                    <h4 class="logo-text">COMMATH XIV 2026</h4>
                 </a>
             </div>
 
@@ -409,7 +409,7 @@ content="COMMATH XIV, COMMATH 2026, lomba matematika nasional, olimpiade matemat
                             <i class="fas fa-user-graduate"></i>
                         </div>
                         <h3 class="option-title">Gelombang I</h3>
-                        <p class="option-date"><i class="far fa-calendar-alt"></i> 10 - 24 Agustus 2026</p>
+                        <p class="option-date"><i class="far fa-calendar-alt"></i> 19 Juni - 5 Agustus 2026</p>
                         <p class="option-desc">Pendaftaran gelombang pertama dibuka untuk siswa tingkat MI/SD, MTs/SMPI,
                             dan MA/SMAI se-Indonesia.</p>
                         <a href="https://docs.google.com/forms/d/e/1FAIpQLSd18dG9FM6dxhxJb02VYQk_bQVhWwjgu393jloEoorApT1ccA/viewform"
@@ -424,7 +424,7 @@ content="COMMATH XIV, COMMATH 2026, lomba matematika nasional, olimpiade matemat
                             <i class="fas fa-users"></i>
                         </div>
                         <h3 class="option-title">Gelombang II</h3>
-                        <p class="option-date"><i class="far fa-calendar-alt"></i> 1 - 10 September 2026</p>
+                        <p class="option-date"><i class="far fa-calendar-alt"></i> 12 - 27 Agustus 2026</p>
                         <p class="option-desc">Pendaftaran gelombang kedua akan dibuka setelah proses seleksi
                             administrasi gelombang pertama selesai.</p>
                         <!-- Link formulir Google Form pendaftaran Gelombang II -->
@@ -546,18 +546,18 @@ content="COMMATH XIV, COMMATH 2026, lomba matematika nasional, olimpiade matemat
 
             let now = new Date();
             if (dateOverride === 'g1') {
-                now = new Date(2026, 7, 15); // Simulated date during Gelombang I (Aug 15)
+                now = new Date(2026, 5, 25); // Simulated date during Gelombang I (June 25)
             } else if (dateOverride === 'g2') {
-                now = new Date(2026, 8, 5); // Simulated date during Gelombang II (Sept 5)
+                now = new Date(2026, 7, 20); // Simulated date during Gelombang II (Aug 20)
             } else if (dateOverride === 'closed') {
-                now = new Date(2026, 9, 20); // Simulated date after registration closed (Oct 20)
+                now = new Date(2026, 8, 20); // Simulated date after registration closed (Sept 20)
             }
 
-            const startG1 = new Date(2026, 7, 10, 0, 0, 0); // 10 Agustus 2026
-            const endG1 = new Date(2026, 7, 24, 23, 59, 59); // 24 Agustus 2026
+            const startG1 = new Date(2026, 5, 19, 0, 0, 0); // 19 Juni 2026 (Month index 5 is June)
+            const endG1 = new Date(2026, 7, 5, 23, 59, 59); // 5 Agustus 2026 (Month index 7 is August)
 
-            const startG2 = new Date(2026, 8, 1, 0, 0, 0); // 1 September 2026
-            const endG2 = new Date(2026, 8, 10, 23, 59, 59); // 10 September 2026
+            const startG2 = new Date(2026, 7, 12, 0, 0, 0); // 12 Agustus 2026 (Month index 7 is August)
+            const endG2 = new Date(2026, 7, 27, 23, 59, 59); // 27 Agustus 2026 (Month index 7 is August)
 
             const g1Card = document.querySelector('.modal-option-card:nth-child(1)');
             const g2Card = document.querySelector('.modal-option-card:nth-child(2)');
