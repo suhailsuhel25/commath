@@ -198,11 +198,6 @@
     <div id="activity-lightbox" class="activity-lightbox" role="dialog" aria-modal="true"
         aria-label="Pratinjau foto dokumentasi kegiatan" aria-hidden="true">
         <div class="activity-lightbox-topbar">
-            <div class="activity-lightbox-meta">
-                <span id="lb-category-label">Grand Final</span>
-                <span class="lb-sep">&bull;</span>
-                <span id="lb-counter">1 / 9</span>
-            </div>
             <button type="button" id="lb-close-btn" class="activity-lightbox-close" aria-label="Tutup pratinjau">
                 <i class="fas fa-times" aria-hidden="true"></i>
             </button>
@@ -388,8 +383,6 @@
 
         const activityLightbox = document.getElementById('activity-lightbox');
         const lbImage = document.getElementById('lb-image');
-        const lbCategoryLabel = document.getElementById('lb-category-label');
-        const lbCounter = document.getElementById('lb-counter');
         const lbCloseBtn = document.getElementById('lb-close-btn');
         const lbPrevBtn = document.getElementById('lb-prev-btn');
         const lbNextBtn = document.getElementById('lb-next-btn');
@@ -403,8 +396,6 @@
             const photoNumber = activeLbIndex + 1;
             lbImage.src = `../Gambar_Baru/Dokumentasi_Kegiatan/${activeLbCategory.code}/${photoNumber}.webp`;
             lbImage.alt = `Dokumentasi ${activeLbCategory.label} COMMATH XIV 2026 - Foto ${photoNumber} dari ${total}`;
-            lbCategoryLabel.textContent = activeLbCategory.label;
-            lbCounter.textContent = `${photoNumber} / ${total}`;
         }
 
         function openActivityLightbox(category, index) {

@@ -2135,28 +2135,9 @@ nav .container {
   right: 1rem;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   z-index: 5;
   pointer-events: none;
-}
-
-.activity-lightbox-meta {
-  pointer-events: auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.4rem 0.9rem;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(var(--color-secondary-rgb), 0.5);
-  color: var(--color-white);
-  font-family: var(--font-heading);
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
-.activity-lightbox-meta .lb-sep {
-  color: var(--color-secondary);
 }
 
 .activity-lightbox-close {
