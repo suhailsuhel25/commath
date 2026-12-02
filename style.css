@@ -1617,24 +1617,32 @@ nav .container {
 
 /* Champions Section */
 .champions-section {
-  padding: 3.5rem 0 5.5rem;
+  padding: 8rem 0;
+}
+
+@media (max-width: 640px) {
+  .champions-section {
+    padding: 5rem 0;
+  }
 }
 
 .champions-header {
-  text-align: center;
+  text-align: left;
   margin-bottom: 2rem;
 }
 
 .champions-header .section-title {
   margin-bottom: 1.75rem;
-  font-size: clamp(1.6rem, 4vw, 2.35rem);
+  display: block;
+  left: 0;
+  transform: none;
 }
 
 .champions-lead {
   color: var(--color-text-light);
   font-size: 0.95rem;
   max-width: 580px;
-  margin: 0 auto;
+  margin: 0;
 }
 
 /* Jenjang Tabs (Mobile-First) */
@@ -1829,10 +1837,6 @@ nav .container {
 @media (min-width: 640px) {
   .page-hero {
     padding: 8.5rem 0 4.5rem;
-  }
-
-  .champions-section {
-    padding: 4.5rem 0 6.5rem;
   }
 
   .jenjang-tab {
