@@ -175,25 +175,34 @@ content="COMMATH XIV, COMMATH 2026, lomba matematika nasional, olimpiade matemat
         <div class="container">
             <h2 class="section-title">Dokumentasi</h2>
             <div class="masonry-gallery">
-                <div class="gallery-item">
-                    <img src="dokumentasi/commath 2024.jpg" alt="COMMATH 2024 Event">
+                <div class="gallery-item gallery-item--poster">
+                    <img src="Gambar_Baru/Ucapan_Selamat/GF_MI_SD/1.webp"
+                        alt="Juara 1 Jenjang MI/SD COMMATH XIV 2026" loading="lazy" decoding="async">
+                </div>
+                <div class="gallery-item gallery-item--poster">
+                    <img src="Gambar_Baru/Ucapan_Selamat/GF_MTS_SMPI/1.webp"
+                        alt="Juara 1 Jenjang MTs/SMPI COMMATH XIV 2026" loading="lazy" decoding="async">
+                </div>
+                <div class="gallery-item gallery-item--poster">
+                    <img src="Gambar_Baru/Ucapan_Selamat/GF_MA_SMAI/1.webp"
+                        alt="Juara 1 Jenjang MA/SMAI COMMATH XIV 2026" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item">
-                    <img src="dokumentasi/IMG-20250308-WA0052.jpg" alt="COMMATH Documentation 1">
+                    <img src="Gambar_Baru/Dokumentasi_Kegiatan/GF/6.webp"
+                        alt="Dokumentasi Babak Grand Final COMMATH XIV 2026" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item">
-                    <img src="dokumentasi/IMG-20250308-WA0053.jpg" alt="COMMATH Documentation 2">
+                    <img src="Gambar_Baru/Dokumentasi_Kegiatan/GF/9.webp"
+                        alt="Momen Panggung Grand Final COMMATH XIV 2026" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item">
-                    <img src="dokumentasi/IMG-20250308-WA0054.jpg" alt="COMMATH Documentation 3">
-                </div>
-                <div class="gallery-item">
-                    <img src="dokumentasi/IMG-20250308-WA0055.jpg" alt="COMMATH Documentation 4">
+                    <img src="Gambar_Baru/Dokumentasi_Kegiatan/SF/1.webp"
+                        alt="Dokumentasi Babak Semi Final COMMATH XIV 2026" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="documentation-cta">
                 <a href="dokumentasi/" class="button">
-                    <i class="fas fa-trophy"></i> Lihat Dokumentasi Lengkap
+                    Lihat Semua Dokumentasi COMMATH XIV &rarr;
                 </a>
             </div>
         </div>
@@ -451,9 +460,6 @@ content="COMMATH XIV, COMMATH 2026, lomba matematika nasional, olimpiade matemat
         <div class="lightbox-content">
             <img id="lightbox-img" src="" alt="Gallery Image">
         </div>
-        <button class="lightbox-nav next" id="lightbox-next-btn" aria-label="Next image">
-            <i class="fas fa-chevron-right"></i>
-        </button>
     </div>
 
     <script>
@@ -674,9 +680,11 @@ content="COMMATH XIV, COMMATH 2026, lomba matematika nasional, olimpiade matemat
                 }
             }
 
-            galleryImages.forEach((img, index) => {
-                img.style.cursor = 'pointer';
-                img.addEventListener('click', () => {
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            galleryItems.forEach((item, index) => {
+                const img = item.querySelector('img');
+                if (!img) return;
+                item.addEventListener('click', () => {
                     openLightbox(img.src);
                     currentImgIndex = index;
                 });

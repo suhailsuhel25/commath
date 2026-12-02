@@ -713,25 +713,22 @@ nav .container {
    ========================================================================== */
 .masonry-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
   padding: 1rem 0;
+}
+
+@media (min-width: 640px) {
+  .masonry-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
 }
 
 @media (min-width: 992px) {
   .masonry-gallery {
-    grid-template-columns: repeat(6, 1fr);
-  }
-  .gallery-item:nth-child(1),
-  .gallery-item:nth-child(2),
-  .gallery-item:nth-child(3) {
-    grid-column: span 2;
-  }
-  .gallery-item:nth-child(4) {
-    grid-column: 2 / span 2;
-  }
-  .gallery-item:nth-child(5) {
-    grid-column: 4 / span 2;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
   }
 }
 
@@ -741,8 +738,16 @@ nav .container {
   overflow: hidden;
   box-shadow: var(--shadow-sm);
   cursor: pointer;
-  aspect-ratio: 4 / 3;
-  border: 1px solid rgba(0, 0, 0, 0.04);
+  aspect-ratio: 16 / 10;
+  border: 1.5px solid rgba(var(--color-secondary-rgb), 0.5);
+  background: radial-gradient(circle at top, #1f1975 0%, #0d1229 100%);
+  transition: var(--transition);
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
 }
 
 .gallery-item img {
@@ -752,21 +757,26 @@ nav .container {
   transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+.gallery-item.gallery-item--poster img {
+  object-fit: contain;
+}
+
 .gallery-item::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(30, 41, 59, 0.4) 0%, transparent 100%);
-  opacity: 0.3;
+  background: linear-gradient(to top, rgba(15, 23, 42, 0.45) 0%, transparent 45%);
+  opacity: 0.45;
   transition: var(--transition);
+  pointer-events: none;
 }
 
 .gallery-item:hover img {
-  transform: scale(1.08);
+  transform: scale(1.05);
 }
 
 .gallery-item:hover::after {
-  opacity: 0.6;
+  opacity: 0.7;
 }
 
 /* ==========================================================================
